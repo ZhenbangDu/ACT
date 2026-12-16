@@ -6,7 +6,7 @@ Zhenbang Du, Yang Jiao, Manan Biyani, Wenke Lee, Yan Gao
 
 ACT plans on-screen text and scene together but renders them separately: a shared layout contract reserves room for the text before the scene is generated, scene-aware compositing places the exact strings on the generated video, and a verifier drives targeted repair. Verifier-guided dual evolution then uses the same feedback to improve both the planning and rendering harness and the video generator.
 
-- Project page: https://github.com/ZhenbangDu/ACT-project-page
+- Project page: https://zhenbangdu.github.io/ACT-project-page/
 - Benchmark data: https://huggingface.co/datasets/ZhenbangDu/IVBench
 
 ## Repository layout
