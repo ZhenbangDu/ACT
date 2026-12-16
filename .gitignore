@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+results/
+out/
+*.mp4
+!ivbench_eval/**/*.mp4

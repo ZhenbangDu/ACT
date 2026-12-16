@@ -1,0 +1,27 @@
+# IVBench-Eval dependencies.
+# Core (always needed):
+numpy
+pillow
+opencv-python
+
+# OCR backend — PP-OCRv6 scene-text, PINNED (NOT PaddleOCR-VL, a doc model):
+#   pip install "paddleocr>=3.7"
+#   pip install paddlepaddle-gpu   # or paddlepaddle (CPU)
+# < 3.7 ignores ocr_version and scores with its own default recogniser; models.py errors on it.
+paddleocr>=3.7
+
+# VLM backend — Gemini (scene-brief alignment); needs GEMINI_API_KEY:
+google-genai
+
+# Subject detector — Grounded-SAM2 (Grounding-DINO box + SAM2 mask):
+transformers
+# sam2   # pip install sam2 (SAM 2.1 weights via HF)
+# fast fallback: YOLOE (open-vocab det+masks, 1 model)
+ultralytics
+
+# Condition-fidelity I2V (optional; DINOv2 retention):
+#   transformers, torch
+# (skel2v/r2v need mmpose / insightface — install when wiring those columns)
+
+# Fast Levenshtein is optional; a pure-python fallback ships in text_match.py.
+python-Levenshtein ; python_version >= "3.8"
