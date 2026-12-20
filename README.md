@@ -58,12 +58,12 @@ PYTHONPATH=. python ivbench_eval/tests/test_ivbench_eval.py
 ## Citation
 
 ```bibtex
-@article{du2026makeroom,
-  title   = {Make Room for the Text: Self-Evolving Agentic Text--Scene
-             Co-Design for Informative Video Generation},
-  author  = {Du, Zhenbang and Jiao, Yang and Biyani, Manan and
-             Lee, Wenke and Gao, Yan},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@misc{du2026makeroom,
+  title  = {Make Room for the Text: Self-Evolving Agentic Text--Scene
+            Co-Design for Informative Video Generation},
+  author = {Du, Zhenbang and Jiao, Yang and Biyani, Manan and
+            Lee, Wenke and Gao, Yan},
+  year   = {2026},
+  url    = {https://zhenbangdu.github.io/ACT-project-page/}
 }
 ```
