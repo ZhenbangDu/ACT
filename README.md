@@ -4,6 +4,8 @@ Code for **Make Room for the Text: Self-Evolving Agentic Text–Scene Co-Design 
 
 Zhenbang Du, Yang Jiao, Manan Biyani, Wenke Lee, Yan Gao
 
+[arXiv:2612.36434](https://arxiv.org/abs/2612.36434) · [Paper (PDF)](https://arxiv.org/pdf/2612.36434)
+
 ACT plans on-screen text and scene together but renders them separately: a shared layout contract reserves room for the text before the scene is generated, scene-aware compositing places the exact strings on the generated video, and a verifier drives targeted repair. Verifier-guided dual evolution then uses the same feedback to improve both the planning and rendering harness and the video generator.
 
 - Project page: https://zhenbangdu.github.io/ACT-project-page/
@@ -58,12 +60,15 @@ PYTHONPATH=. python ivbench_eval/tests/test_ivbench_eval.py
 ## Citation
 
 ```bibtex
-@misc{du2026makeroom,
-  title  = {Make Room for the Text: Self-Evolving Agentic Text--Scene
-            Co-Design for Informative Video Generation},
-  author = {Du, Zhenbang and Jiao, Yang and Biyani, Manan and
-            Lee, Wenke and Gao, Yan},
-  year   = {2026},
-  url    = {https://zhenbangdu.github.io/ACT-project-page/}
+@misc{du2026makeroomtextselfevolving,
+  title         = {Make Room for the Text: Self-Evolving Agentic
+                   Text-Scene Co-Design for Informative Video Generation},
+  author        = {Zhenbang Du and Yang Jiao and Manan Biyani and
+                   Wenke Lee and Yan Gao},
+  year          = {2026},
+  eprint        = {2612.36434},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.36434}
 }
 ```
